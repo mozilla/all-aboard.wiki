@@ -33,5 +33,5 @@ Once the page loads:
 9. Ensure that the subheading "Get your passwords, bookmarks and history on the go." is visible.
 10. Confirm that the FxA sign-up form is loaded and not the sign-in form.
 11. Confirm that there is a "No thanks" link below the FxA sign-up form.
-12. After the specified in config.json has elapsed, you should receive a notification but, the sidebar should not auto open.
+12. [Adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be two hours in the future.
 13. Ensure that the lightbulb icon in the chrome "lights up"
