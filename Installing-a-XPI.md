@@ -15,4 +15,4 @@ Now we are ready to install the XPI
 3. You will be prompted to install the add-on. Click on install.
 4. The browser should confirm that the add-on is successfully installed.
 
-And now, the real testing begins. Are you ready grasshopper? [Then proceed](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-without-a-config.json).
+And now, the real testing begins. Are you ready grasshopper? [Then proceed](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-With-A-XPI-or-Funnelcake).
