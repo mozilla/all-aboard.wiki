@@ -33,7 +33,7 @@ Once the page loads:
 9. Ensure that the subheading "Get your passwords, bookmarks and history on the go." is visible.
 10. Confirm that the FxA sign-up form is loaded and not the sign-in form.
 11. Confirm that there is a "No thanks" link below the FxA sign-up form.
-12. [Adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be two hours in the future.
+12. [Adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be two hours into the future.
 13. Once you have completed the previous step, opened the browser, and ~60 seconds have elapsed, ensure that:
 14. the light bulb icon in the chrome "lights up"
 15. A system(toaster) notification is displayed.
@@ -46,3 +46,63 @@ Complete all steps under First Run, then:
 2. Ensure that the icon used in the dialog is the Firefox logo
 3. There should be a total of three notifications
 4. After the third notification, wait to ensure that a fourth is not triggered.
+
+## Values Flow
+
+Complete all steps under First Run**(be sure to select the answer “Do good”)**, then:
+
+1. After completing firstrun, [adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be two hours into the future.
+2. Once you have completed the previous step, opened the browser, and ~60 seconds have elapsed, ensure that:
+3. You receive the first notification.
+4. Ensure that the copy of the toaster notification reads as follows: "Firefox is made for people, not profit."
+5. Click on either the chrome icon or, the notification dialog. (Note: As you interact with follow on notifications, alternate between clicking the chrome icon, and clicking the notification dialog)
+6. The sidebar should open and present the user with the following question: **Who stands behind Firefox?**
+7. Select any of the possible answers or neither, and click the "Show Answer" button.
+8. Confirm that the correct radio button is selected, and that the copy is bold.
+9. Confirm that there is additional copy displayed below the "Show Answer" button.
+10. Click on the "Learn more" link.
+11. Clicking the link should open a new tab and load the the following url: https://www.mozilla.org/internet-health/
+12. Confirm that the user has been awarded the first star.
+13. Also, confirm that the copy "Look for more info tomorrow" is now visible below the stars.
+14. After completing the above, [adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be 24 hours into the future.
+15. Once the browser has restarted and, ~60 seconds have elapsed
+16. Ensure that the next notification is triggered.
+17. Ensure that the light bulb in the chrome light up
+18. Confirm that the notification copy reads "Firefox keeps you in control online."
+19. Trigger the sidebar by interacting with either the chrome icon or the notification dialog.
+20. The sidebar should open and present the user with the following question: **Why does Mozilla care about privacy?**
+21. Select any of the possible answers or neither, and click the "Show Answer" button.
+22. Confirm that the correct radio button is selected, and that the copy is bold.
+23. Confirm that there is additional copy displayed below the "Show Answer" button.
+24. Click the "Learn how to keep what’s personal private." link
+25. Clicking the link should open a new tab and load the the following url: https://www.mozilla.org/firefox/private-browsing/
+26. Confirm that the user has been awarded the second star.
+27. Also, confirm that the copy "Look for more info tomorrow" is now visible below the stars.
+28. After completing the above, [adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be 24 hours into the future.
+29. Once the browser has restarted and, ~60 seconds have elapsed
+30. Ensure that the next notification is triggered.
+31. Ensure that the light bulb in the chrome light up
+32. Confirm that the notification copy reads "Firefox relies on a healthy Internet."
+33. Trigger the sidebar by interacting with either the chrome icon or the notification dialog.
+34. The sidebar should open and present the user with the following question: **What keeps the Internet healthy?**
+35. Select any of the possible answers or neither, and click the "Show Answer" button.
+36. Confirm that the correct radio button is selected, and that the copy is bold.
+37. Confirm that there is additional copy displayed below the "Show Answer" button.
+38. Click on the "See what Mozilla is doing to measure and improve Internet health." link.
+39. Clicking the link should open a new tab and load the the following url: https://www.mozilla.org/en-US/internet-health/ 
+40. Confirm that the user has been awarded the third star.
+41. Also, confirm that the copy "Look for more info tomorrow" is now visible below the stars.
+42. After completing the above, [adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be 24 hours into the future.
+43. Once the browser has restarted and, ~60 seconds have elapsed
+44. Ensure that the next notification is triggered.
+45. Ensure that the light bulb in the chrome light up
+46. Confirm that the notification copy reads "Firefox is the only independent browser."
+47. Trigger the sidebar by interacting with either the chrome icon or the notification dialog.
+48. The sidebar should open and present the user with the following question: **What gets Mozilla out of bed in the morning?**
+49. Select any of the possible answers or neither, and click the "Show Answer" button.
+50. Confirm that the correct radio button is selected, and that the copy is bold.
+51. Confirm that there is additional copy displayed below the "Show Answer" button.
+52. Click on the "Stay informed" link.
+53. Clicking the link should open a new tab and load the the following url: https://www.mozilla.org/en-US/#newsletter-subscribe 
+54. Also, confirm that the user has been awarded the fourth and final star.
+55. After completing this sidebar there should be no further notifications
