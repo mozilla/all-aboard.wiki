@@ -11,8 +11,8 @@ One of the ways you can assist in the functional testing of the All Aboard add-o
 Now we are ready to install the XPI
 
 1. Locate the XPI file you downloaded.
-2. With developer edition running, simple drag and drop the XPI onto the browser window
+2. With developer edition running, simply drag and drop the XPI onto the browser window
 3. You will be prompted to install the add-on. Click on install.
-4. The browser should confirm that the add-on is installed.
+4. The browser should confirm that the add-on is successfully installed.
 
-And now, the real testing begins. Are you ready grasshopper? Then proceed.
+And now, the real testing begins. Are you ready grasshopper? [Then proceed](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-without-a-config.json).
