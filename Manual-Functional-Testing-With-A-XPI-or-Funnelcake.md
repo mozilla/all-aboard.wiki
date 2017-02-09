@@ -43,7 +43,7 @@ Once the page loads:
 Complete all steps under First Run, then:
 
 1. After having received the first notification, do not interact with either the chrome icon, nor the notification dialog.
-2. Ensure that the icon used in the dialog is the Firefox logo
+2. Ensure that the icon used in the dialog is a light bulb with a 1 inside a little green box.
 3. There should be a total of three notifications
 4. After the third notification, wait to ensure that a fourth is not triggered.
 
