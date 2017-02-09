@@ -34,6 +34,9 @@ If you are comfortable using Git, or have installed the [Git for Windows](https:
 
 If you are not comfortable with the above, no problem, simply follow the steps below to download a copy of the code to your machine.
 
-1. Head to [https://github.com/mozilla/all-aboard/](https://github.com/mozilla/all-aboard/)
+1. Head to [https://github.com/mozilla/all-aboard/](https://github.com/mozilla/all-aboard/) [If you are testing the 1.6 release, [use this link](https://github.com/mozilla/all-aboard/tree/all-aboard-1-6).]
 2. Click on the green "Clone or Download" button.
 3. Click on "Download ZIP"
+4. Once the download has completed, you should have a file called `all-aboard-all-aboard-1-6.zip` on your local machine.
+5. Go to it's location, and move it to a folder closer to the root of your computer. Maybe something like, `C:\testing`
+6. Paste the ZIP file there, right click the file, and select "Extract files"
