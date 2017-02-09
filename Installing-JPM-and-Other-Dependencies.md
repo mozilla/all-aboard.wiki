@@ -2,6 +2,10 @@ So, you want to JPM your own XPI? Well, alrighty then.
 
 Below follow the steps you need to get all of the dependencies set-up in order to test the add-on using `jpm`. A lot of the instructions are cross platform applicable but, as mentioned in other areas, we are focused on testing on the Windows platform and so, the steps below will be Windows focused.
 
+## Install Firefox Dev Edition
+
+Ensure that you have the latest version of [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) installed.
+
 ## Install Nodejs
 
 It used to be quite the thing to get Nodejs up and running on Windows but, thankfully nowadays, it is drop dead easy. Simply head over to the [Nodejs website](https://nodejs.org/), download the installer, run it, and you are good to go.
