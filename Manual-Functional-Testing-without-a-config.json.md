@@ -35,7 +35,7 @@ Once the page loads:
 11. Confirm that there is a "No thanks" link below the FxA sign-up form.
 12. [Adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be two hours in the future.
 13. Once you have completed the previous step, opened the browser, and ~60 seconds have elapsed, ensure that:
-14. the lightbulb icon in the chrome "lights up"
+14. the light bulb icon in the chrome "lights up"
 15. A system(toaster) notification is displayed.
 
 ## Three Notifications
