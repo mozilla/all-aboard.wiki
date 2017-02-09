@@ -39,4 +39,7 @@ If you are not comfortable with the above, no problem, simply follow the steps b
 3. Click on "Download ZIP"
 4. Once the download has completed, you should have a file called `all-aboard-all-aboard-1-6.zip` on your local machine.
 5. Go to it's location, and move it to a folder closer to the root of your computer. Maybe something like, `C:\testing`
-6. Paste the ZIP file there, right click the file, and select "Extract files"
+6. Paste the ZIP file there, right click the file, and select "Extract All"
+7. Inside the `testing` folder from step 5, you should now have a new folder called `all-aboard-all-aboard-1-6`
+8. Open the command prompt utility from before and type: `cd c:\testing\all-aboard-all-aboard-1-6'
+9. You are now at the root of the project folder, and are [ready to move on to testing](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-with-JPM).
