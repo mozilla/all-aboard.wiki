@@ -37,3 +37,12 @@ Once the page loads:
 13. Once you have completed the previous step, opened the browser, and ~60 seconds have elapsed, ensure that:
 14. the lightbulb icon in the chrome "lights up"
 15. A system(toaster) notification is displayed.
+
+## Three Notifications
+
+Complete all steps under First Run, then:
+
+1. After having received the first notification, do not interact with either the chrome icon, nor the notification dialog.
+2. Ensure that the icon used in the dialog is the Firefox logo
+3. There should be a total of three notifications
+4. After the third notification, wait to ensure that a fourth is not triggered.
