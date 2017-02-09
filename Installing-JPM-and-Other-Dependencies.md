@@ -41,5 +41,8 @@ If you are not comfortable with the above, no problem, simply follow the steps b
 5. Go to it's location, and move it to a folder closer to the root of your computer. Maybe something like, `C:\testing`
 6. Paste the ZIP file there, right click the file, and select "Extract All"
 7. Inside the `testing` folder from step 5, you should now have a new folder called `all-aboard-all-aboard-1-6`
-8. Open the command prompt utility from before and type: `cd c:\testing\all-aboard-all-aboard-1-6'
-9. You are now at the root of the project folder, and are [ready to move on to testing](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-with-JPM).
+8. While you are downloading and unzipping things, [download the config.json file](https://gist.github.com/schalkneethling/3c12fee85b60be964940c5ee20f4337e/archive/6a4484f4133e0f7f3e05e6221ec005e93e538057.zip) you will need a little later.
+9. Once the above completes, unzip it as you did above.
+10. Next copy the config.json file that will be inside the extracted folder, and paste it at the root of `c:\testing\all-aboard-all-aboard-1-6`
+11. Open the command prompt utility from before and type: `cd c:\testing\all-aboard-all-aboard-1-6'
+12. You are now at the root of the project folder, and are [ready to move on to testing](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-with-JPM).
