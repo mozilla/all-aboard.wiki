@@ -5,6 +5,8 @@ There are a couple of flows we need to test to ensure that this add-on is all it
 With the add-on installed, copy and paste the following URL into your browser's address browser:
 https://www.mozilla.org/en-US/firefox/46.0/firstrun/
 
+> Note: As soon as the browser opens, before doing any testing, open a new tab and type `about:config` in the address bar. Click "I accept the risk", and paste the following string into the search field `browser.newtab.preload`. Double click on the preference noting that it changes from `true` to `false`.
+
 ## First Run [Opt-out]
 
 Once the page loads:
