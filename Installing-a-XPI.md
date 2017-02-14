@@ -1,6 +1,6 @@
 One of the ways you can assist in the functional testing of the All Aboard add-on, is by installing a compiled version of the add-on, also known as a XPI.
 
-1. [Download the XPI](https://github.com/mozilla/all-aboard/releases/tag/v1.6.0-beta2)
+1. [Download the XPI](https://github.com/mozilla/all-aboard/releases/tag/v1.6.0-beta3)
 2. Ensure that you have the latest version of [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) installed.
 3. Open up the browser.
 4. In the address bar type `about:config`
