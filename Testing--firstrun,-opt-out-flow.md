@@ -1,4 +1,4 @@
-## First Run [Opt-out] with XPI or Funnelcake
+## First Run [Opt-out] with XPI, Funnelcake, or JPM
 
 Once the page loads:
 
