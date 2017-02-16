@@ -52,7 +52,7 @@ Complete all steps under First Run**(be sure to select the answer “Do it yours
 5. Go to about:home in the browser address bar.
 6. The snippet under the search input should read: "Get the most search options out of the box (not a real box — that would be wasteful)."
 7. The button copy should read: "Try it Now"
-8. The icon should be TBD
+8. The icon should be a magnifying class above a cardboard box, with a picture of a fox face on the box.
 9. Clicking the button should open the "Don’t settle when searching" sidebar.
 10. Complete the sidebar's main call to action.
 11. After completing the above, close the browser, and [adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be 24 hours into the future.
