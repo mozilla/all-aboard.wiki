@@ -45,7 +45,7 @@ Complete all steps under First Run**(be sure to select the answer “Do it yours
 3. Go to about:home in the browser address bar.
 4. The snippet under the search input should read: "Get the most search options out of the box (not a real box — that would be wasteful)."
 5. The button copy should read: "Try it Now"
-6. The icon should be TBD
+6. The icon should be a magnifying class above a cardboard box, with a picture of a fox face on the box.
 7. Clicking the button should open the "Don’t settle when searching" sidebar.
 8. Complete the sidebar's main call to action.
 9. Wait for the next notification.
