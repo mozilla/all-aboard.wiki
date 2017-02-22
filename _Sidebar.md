@@ -4,10 +4,15 @@
 * [Installing a XPI](https://github.com/mozilla/all-aboard/wiki/Installing-a-XPI)
 * [Installing JPM and Other Dependencies](https://github.com/mozilla/all-aboard/wiki/Installing-JPM-and-Other-Dependencies)
 
-## Testing with JPM
-
-* [Testing firstrun](https://github.com/mozilla/all-aboard/wiki/Testing--firstrun)
-
 ## Testing with a XPI or Funnelcake
 
+* [Firstrun - Opt-out](https://github.com/mozilla/all-aboard/wiki/Testing--firstrun,-opt-out-flow)
 * [Testing firstrun](https://github.com/mozilla/all-aboard/wiki/Testing-firstrun)
+* [Notifications](https://github.com/mozilla/all-aboard/wiki/Testing-Notifications)
+* [Values Flow](https://github.com/mozilla/all-aboard/wiki/Testing-the-Values-Flow)
+* [Utility Flow](https://github.com/mozilla/all-aboard/wiki/Testing-the-Utility-Flow)
+
+## Testing with JPM
+
+* [Firstrun - Opt-out](https://github.com/mozilla/all-aboard/wiki/Testing--firstrun,-opt-out-flow)
+* [Testing firstrun](https://github.com/mozilla/all-aboard/wiki/Testing--firstrun)
