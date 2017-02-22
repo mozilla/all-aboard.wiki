@@ -18,3 +18,4 @@
 * [Firstrun](https://github.com/mozilla/all-aboard/wiki/Testing--firstrun)
 * [Notifications](https://github.com/mozilla/all-aboard/wiki/Notifications)
 * [Values Flow](https://github.com/mozilla/all-aboard/wiki/Values-Flow)
+* [Utility Flow](https://github.com/mozilla/all-aboard/wiki/Utility-Flow)
