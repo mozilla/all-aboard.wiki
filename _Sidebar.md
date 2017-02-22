@@ -4,9 +4,10 @@
 * [Installing a XPI](https://github.com/mozilla/all-aboard/wiki/Installing-a-XPI)
 * [Installing JPM and Other Dependencies](https://github.com/mozilla/all-aboard/wiki/Installing-JPM-and-Other-Dependencies)
 
-## [Testing with XPI or Funnelcake](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-With-A-XPI-or-Funnelcake)
+## Landing
 
-## [Testing with JPM](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-with-JPM)
+* [Testing with XPI or Funnelcake](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-With-A-XPI-or-Funnelcake)
+* [Testing with JPM](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-with-JPM)
 
 ## Testing with a XPI or Funnelcake
 
