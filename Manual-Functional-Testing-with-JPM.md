@@ -16,34 +16,10 @@ One thing to note. Once you have completed a specific test scenario, press `ctrl
 
 > Note: As soon as the browser opens, before doing any testing, open a new tab and type `about:config` in the address bar. Click "I accept the risk", and paste the following string into the search field `browser.newtab.preload`. Double click on the preference noting that it changes from `true` to `false`. You need to perform these steps each time you close and restart the browser.
 
-## First Run [Opt-out]
+## What To Test
 
-Once the page loads:
-
-1. Ensure that the page title reads “Welcome to Firefox”
-2. Ensure that there is a sub-heading that reads "Answer a couple of questions to get set up."
-3. Ensure that the question dialog is shown
-4. Ensure that there is a “No thanks” link option to opt-out below the dialog.
-5. Clicking the “No thanks” link, should open about:home and end the experience.
-
-## First Run
-
-Once the page loads:
-
-1. Ensure that the page title reads "Welcome to Firefox"
-2. Ensure that there is a sub-heading that reads "Answer a couple of questions to get set up."
-2. Ensure that the question dialog is shown
-3. Ensure that there is a "No thanks" link option to opt-out below the dialog.
-4. Select either of the first two options
-5. Confirm that the "No thanks" link is no longer present.
-6. Select either of the answers to the second question.
-7. Click the "Go!" button.
-8. Ensure that the page title now reads "Take your Web with you"
-9. Ensure that the subheading "Get your passwords, bookmarks and history on the go." is visible.
-10. Confirm that the FxA sign-up form is loaded and not the sign-in form.
-11. Confirm that there is a "No thanks" link below the FxA sign-up form.
-14. After a few seconds, the light bulb icon in the chrome should light up
-15. Also ensure that a system(toaster) notification is displayed.
+* [Firstrun - Opt-out](https://github.com/mozilla/all-aboard/wiki/Testing--firstrun,-opt-out-flow)
+* [Firstrun](https://github.com/mozilla/all-aboard/wiki/%5BJPM%5D-Testing--firstrun)
 
 ## Three Notifications
 
