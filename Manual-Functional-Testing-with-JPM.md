@@ -20,15 +20,7 @@ One thing to note. Once you have completed a specific test scenario, press `ctrl
 
 * [Firstrun - Opt-out](https://github.com/mozilla/all-aboard/wiki/Testing--firstrun,-opt-out-flow)
 * [Firstrun](https://github.com/mozilla/all-aboard/wiki/%5BJPM%5D-Testing--firstrun)
-
-## Three Notifications
-
-Complete all steps under First Run, then:
-
-1. After having received the first notification, do not interact with either the chrome icon, nor the notification dialog.
-2. Ensure that the icon used in the dialog is a light bulb with a 1 inside a little green box.
-3. There should be a total of three notifications
-4. After the third notification, wait to ensure that a fourth is not triggered.
+* [Notifications](https://github.com/mozilla/all-aboard/wiki/Notifications)
 
 ## Values Flow
 
