@@ -7,7 +7,7 @@ If you are going to test using a compiled XPI, ensure you follow the steps to [i
 ## What To Test
 
 * [Firstrun - Opt-out](https://github.com/mozilla/all-aboard/wiki/Testing--firstrun,-opt-out-flow)
-* [Firstrun](https://github.com/mozilla/all-aboard/wiki/%5BXPI-or-Funnelcake%5D-Testing-firstrun)
-* [Notifications](https://github.com/mozilla/all-aboard/wiki/%5BXPI-or-Funnelcake%5D-Testing-Notifications)
-* [Values Flow](https://github.com/mozilla/all-aboard/wiki/%5BXPI-or-Funnelcake%5D-Testing-the-Values-Flow)
-* [Utility Flow](https://github.com/mozilla/all-aboard/wiki/%5BXPI-or-Funnelcake%5D-Testing-the-Utility-Flow)
+* [Firstrun](https://github.com/mozilla/all-aboard/wiki/Testing-firstrun)
+* [Notifications](https://github.com/mozilla/all-aboard/wiki/Testing-Notifications)
+* [Values Flow](https://github.com/mozilla/all-aboard/wiki/Testing-the-Values-Flow)
+* [Utility Flow](https://github.com/mozilla/all-aboard/wiki/Testing-the-Utility-Flow)
