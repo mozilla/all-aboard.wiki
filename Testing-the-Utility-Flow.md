@@ -9,6 +9,9 @@ Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/
 3. You receive the first notification.
 4. Ensure that the copy of the toaster notification reads as follows: "Search how you want with Firefox."
 5. Once you receive the first notification, click on either the chrome icon or, the notification dialog. (Note: As you interact with follow on notifications, alternate between clicking the chrome icon, and clicking the notification dialog)
+
+### Sidebar 1
+
 6. The sidebar should open and present the user with content with the following heading: **Don’t settle when searching**
 7. Click on the "Try it now" button.
 8. This should activate the search field in the browser, and also show the associated drop down displaying the various search provider options.
@@ -22,6 +25,9 @@ Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/
 16. Ensure that the light bulb in the chrome light up
 17. Confirm that the notification copy reads "Browse privately with Firefox."
 18. Trigger the sidebar by interacting with either the chrome icon or, the notification dialog.
+
+### Sidebar 2
+
 19. The sidebar should open and present the user with content with the following heading: **Outfox the trackers**
 20. Click the "Try Private Browsing" button.
 21. This should open the top-right, hamburger menu with the Private Browsing icon highlighted.
@@ -35,6 +41,9 @@ Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/
 29. Ensure that the light bulb in the chrome light up
 30. Confirm that the notification copy is "Take Firefox with you."
 31. Trigger the sidebar by interacting with either the chrome icon or the notification dialog.
+
+### Sidebar 3
+
 32. The sidebar should open and present the user with content with the following heading: **Put the fox in your pocket**
 24. Confirm that the user has been automatically awarded the third star.
 25. Also, confirm that the copy "Look for another tip tomorrow" is now visible below the stars.
@@ -49,6 +58,9 @@ Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/
 34. Ensure that the light bulb in the chrome light up
 35. Confirm that the notification copy is "Make your Firefox your own."
 36. Trigger the sidebar by interacting with either the chrome icon or the notification dialog.
+
+### Sidebar 4
+
 37. The sidebar should open and present the user with content with the following heading: **Make it your own**
 38. Click on the "Try Add-ons" button.
 39. Ensure that a new tab opens and loads the [AMO](https://addons.mozilla.org/firefox/) website.
