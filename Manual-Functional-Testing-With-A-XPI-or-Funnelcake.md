@@ -5,15 +5,13 @@ There are a couple of flows we need to test to ensure that this add-on is all it
 With the add-on installed, copy and paste the following URL into your browser's address bar:
 https://www.mozilla.org/en-US/firefox/51.0/firstrun/
 
-> Note: As soon as the browser opens, before doing any testing, open a new tab and type `about:config` in the address bar. Click "I accept the risk", and paste the following string into the search field `browser.newtab.preload`. Double click on the preference noting that it changes from `true` to `false`. You need to perform these steps each time you close and restart the browser.
+> Note: As soon as the browser opens, before doing any testing, open a new tab and type `about:config` in the address bar. Click "I accept the risk", and paste the following string into the search field `browser.newtab.preload`. Double click on the preference noting that it changes from `true` to `false`. If you do not uninstall and reinstall either the XPI or Funnelcake, you should only need to perform these steps the first time your open the browser, as the preference should persist between sessions.
 
 ## What To Test
 
 * [Firstrun - Opt-out](https://github.com/mozilla/all-aboard/wiki/Testing--firstrun,-opt-out-flow)
 * [Firstrun](https://github.com/mozilla/all-aboard/wiki/%5BXPI-or-Funnelcake%5D-Testing-firstrun)
 * [Notifications](https://github.com/mozilla/all-aboard/wiki/%5BXPI-or-Funnelcake%5D-Testing-Notifications)
-
-After completing the above steps, you will have to [reinstall the add-on](https://github.com/mozilla/all-aboard/wiki/Reinstalling-The-Add-On-From-A-XPI) to wipe it's current state and start over.
 
 ## Values Flow
 
