@@ -6,8 +6,8 @@
 
 ## Landing
 
-* [Testing with XPI or Funnelcake](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-With-A-XPI-or-Funnelcake)
-* [Testing with JPM](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-with-JPM)
+* [Testing with XPI or Funnelcake Home](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-With-A-XPI-or-Funnelcake)
+* [Testing with JPM Home](https://github.com/mozilla/all-aboard/wiki/Manual-Functional-Testing-with-JPM)
 
 ## Testing with a XPI or Funnelcake
 
