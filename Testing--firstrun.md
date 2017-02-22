@@ -1,5 +1,3 @@
-## First Run
-
 Once the page loads:
 
 1. Ensure that the page title reads "Welcome to Firefox"
