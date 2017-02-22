@@ -1,3 +1,5 @@
+Open the browser and navigate to the following URL: https://www.mozilla.org/firefox/51.0/firstrun/.
+
 Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/%5BXPI-or-Funnelcake%5D-Testing-firstrun), then:
 
 1. Close the browser, and [adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be two hours into the future.
