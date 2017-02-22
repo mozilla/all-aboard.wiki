@@ -9,6 +9,9 @@ Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/
 3. You receive the first notification.
 4. Ensure that the copy of the toaster notification reads as follows: "Firefox is made for people, not profit."
 5. Click on either the chrome icon or, the notification dialog. (Note: As you interact with follow on notifications, alternate between clicking the chrome icon, and clicking the notification dialog)
+
+### Sidebar 1
+
 6. The sidebar should open and present the user with the following question: **Who stands behind Firefox?**
 7. Select any of the possible answers or neither, and click the "Show Answer" button.
 8. Confirm that the correct radio button is selected, and that the copy is bold.
@@ -24,6 +27,9 @@ Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/
 18. Ensure that the light bulb in the chrome light up
 19. Confirm that the notification copy reads "Firefox keeps you in control online."
 20. Trigger the sidebar by interacting with either the chrome icon or the notification dialog.
+
+### Sidebar 2
+
 21. The sidebar should open and present the user with the following question: **Why does Mozilla care about privacy?**
 22. Select any of the possible answers or neither, and click the "Show Answer" button.
 23. Confirm that the correct radio button is selected, and that the copy is bold.
@@ -39,6 +45,9 @@ Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/
 33. Ensure that the light bulb in the chrome light up
 34. Confirm that the notification copy reads "Firefox relies on a healthy Internet."
 35. Trigger the sidebar by interacting with either the chrome icon or the notification dialog.
+
+### Sidebar 3
+
 36. The sidebar should open and present the user with the following question: **What keeps the Internet healthy?**
 37. Select any of the possible answers or neither, and click the "Show Answer" button.
 38. Confirm that the correct radio button is selected, and that the copy is bold.
@@ -54,6 +63,9 @@ Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/
 48. Ensure that the light bulb in the chrome light up
 49. Confirm that the notification copy reads "Firefox is the only independent browser."
 50. Trigger the sidebar by interacting with either the chrome icon or the notification dialog.
+
+### Sidebar 4
+
 51. The sidebar should open and present the user with the following question: **What gets Mozilla out of bed in the morning?**
 52. Select any of the possible answers or neither, and click the "Show Answer" button.
 53. Confirm that the correct radio button is selected, and that the copy is bold.
