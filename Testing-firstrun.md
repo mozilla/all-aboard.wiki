@@ -1,4 +1,5 @@
 Open the browser and navigate to the following URL:
+
 https://www.mozilla.org/firefox/51.0/firstrun/
 
 1. Ensure that the page title reads "Welcome to Firefox"
