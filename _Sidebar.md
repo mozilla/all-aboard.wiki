@@ -7,3 +7,7 @@
 ## Testing with JPM
 
 * [Testing firstrun](https://github.com/mozilla/all-aboard/wiki/Testing--firstrun)
+
+## Testing with a XPI or Funnelcake
+
+* [Testing firstrun](https://github.com/mozilla/all-aboard/wiki/Testing-firstrun)
