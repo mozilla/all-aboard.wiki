@@ -1,6 +1,4 @@
-## First Run [Opt-out] with XPI, Funnelcake, or JPM
-
-Once the page loads:
+Open the browser and navigate to the following URL: https://www.mozilla.org/firefox/51.0/firstrun/
 
 1. Ensure that the page title reads “Welcome to Firefox”
 2. Ensure that there is a sub-heading that reads "Answer a couple of questions to get set up."
