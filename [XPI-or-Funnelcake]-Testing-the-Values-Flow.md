@@ -1,4 +1,4 @@
-Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/%5BXPI-or-Funnelcake%5D-Testing-firstrun)**(be sure to select the answer “Do good”)**, then:
+Complete all steps under [First Run](https://github.com/mozilla/all-aboard/wiki/%5BXPI-or-Funnelcake%5D-Testing-firstrun) **(be sure to select the answer “Do good”)**, then:
 
 1. After completing firstrun, [adjust your system clock](https://github.com/mozilla/all-aboard/wiki/Adjust-your-system-clock) to be two hours into the future.
 2. Once you have completed the previous step, opened the browser, and ~60 seconds have elapsed, ensure that:
